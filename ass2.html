@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <label>
+        Enter the Student Name:
+    </label>
+    <input id="in" type="text">
+    <button id="btn">Add</button>
+    <table border="1">
+        <tr>
+
+            <th>
+                Name
+            </th>
+             <th>
+            count
+        </th>
+         <th>
+            action
+        </th>
+        </tr>
+        <tbody id="tablebody">
+
+        </tbody>
+       
+    </table>
+
+    <!-- <h1>Enter the First No: </h1><input id="bt1">
+    <h1>Enter the second No: </h1><input id="bt2">
+    <br>
+    <button id="add">Add</button>
+    <button id="sub">sub</button>
+
+    <h2 id="r1">The Result is: </h2>
+
+    <h3 id="st">Welcome</h3>
+    <button id="bt3">change style</button> -->
+
+    <script>
+
+
+
+    //     document.getElementById("bt3").addEventListener("click",function(){
+
+    //         let g=document.getElementById("st");
+    //         g.style.display="none";
+
+    //     })
+    //     document.getElementById("bt1").value;
+    //     document.getElementById("bt2").value;
+
+    //     document.getElementById("add").addEventListener("click",function(){
+    //          let a=document.getElementById("bt1").value;
+    //     let b=document.getElementById("bt2").value;
+    //         a=parseInt(a);
+    //         b=parseInt(b);
+
+    //     let r=parseInt(a+b);
+    //     document.getElementById("r1").textContent=r;
+    //     })
+
+    //     function fun1()
+    //     {
+    //         var a=10;
+    //         var b=9;
+    //         console.log(a+b);
+    //     }
+
+    //     function fun2()
+    //     {
+    //         var a=10;
+    //         var b=9;
+    //         console.log(a-b);
+    //     }
+
+    //      let fun3=()=>{
+    //         5+8;                //arrow function
+    //      };
+         
+
+    //     let divi=function(a,b)          //function expression
+    //     {
+    //        return a+b;
+            
+    //     };
+
+    //     let res=divi(100,25);
+    //     console.log(res);
+
+        
+
+    //     fun1();
+    //     fun2();
+    //     fun3();
+
+    //     // let welcome =function(name){console.log("Welcome"+name);};
+    //     // let accept =function(myfun){let temp=prompt("Enter The name: "); myfun(temp);};     //callback function ids function pass to other function
+
+    //     // accept(welcome);
+
+    //     let arr=[100,20,60,70,45,80,90,11,60,37,90,98,86];          //array
+    //     let arr1=arr.filter((x)=>x>=40);
+        
+    //     console.log(arr1);
+
+    //     let arr2=[10,11,12,13,14];
+    //     let re=arr2.map((x)=>x*x);
+    //     for(let i=0;i<arr2.length;i++)
+    //     {
+    //         console.log(re[i]);
+    //     }
+        
+
+
+    //     let obj={id:1,name:"abc",marks:90};
+    //     obj.address="Pune";
+    //     console.log(obj.id);
+
+    //     for(let k in obj)
+    //     {
+    //         console.log(k);
+    //         console.log(obj[k]);
+    //         console.log(k+":"+obj[k]);
+    //     }
+
+
+
+    //     //spread : copy of array
+
+    //     let a1=[10,20,30];
+    //     let a2=[...arr1];
+    //     a1.push(20);
+    //     console.log("arr1"+a1); 
+    //     console.log("arr2"+a2);
+
+
+    //     //array of object
+    //     let b=[{id:1,name:"abc"},{id:2,name:"xyz"}];
+    //     for(let i=0;i<arr.length;i++)
+    //     {
+    //         let ob=b[i];
+    //         for(let k in ob)
+    //         {
+    //             console.log(k+":-"+ob[k]);
+    //         }
+    //     }
+
+
+        
+    //     //DOM:document object model
+    //    // -it is tree like structure created by browser 
+    //    //interface between webpage and js
+    //    //document is object to select the webpage
+
+    //    //method 1:getElementById
+
+    // //    let w=document.getElementById("g1");
+    // //    console.log(w.textContent);
+    // //    w.textContent="Welcome";
+
+    //    //innerHTML:render html code send by backend to webpage 
+
+    //    //textContent:display pure text on webpage
+
+    //    //addEventListener():take action to a event in method pass event and function
+
+    //    //createElement
+    //    //remove 
+       
+       document.getElementById("btn").addEventListener("click",function()
+    {
+        let x=document.getElementById("in").value;
+        let row=document.createElement("tr");
+        let cell=document.createElement("td");
+        cell.textContent=x;
+        row.append(cell);
+
+        cell=document.createElement("td");
+        cell.textContent=0;
+        row.append(cell);
+
+
+        cell=document.createElement("td");
+        let btn1=document.createElement("button");
+        btn1.textContent="Vote";
+        cell.append(btn1);
+        row.append(cell);
+        document.getElementById("tablebody").append(row);
+
+        btn1.addEventListener("click",function(e){//eventlistener object:e(stores info about event)
+            e.target.parentElement.previosElementSibling.textContent++;    //target will target to itself button
+
+        })
+
+    })
+
+
+    </script>
+   
+</body>
+</html>

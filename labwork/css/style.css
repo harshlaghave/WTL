@@ -1,0 +1,78 @@
+.lo
+{
+    color: rgb(0, 0, 0);
+    background-color: rgb(226, 20, 20);
+}
+
+h1
+{
+
+    color: aqua;
+    background-color: rgb(255, 140, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    font-style: italic;
+    font-weight: 600;
+}
+
+#e3
+{
+    color: blueviolet;
+    border-style: solid;
+    border-width: 5px;
+    border-radius: 10px;
+    padding:5px;
+    border-color: gold;
+
+    
+}
+
+h5{
+    background: linear-gradient(to right,skyblue,yellow);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+   
+
+}
+
+body{
+    background-image: url("OIP.jpeg");
+     background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+#box1
+{
+    border:5px solid;
+    width:250px;
+    height:250px;
+    font-size:22px;
+    background:rgb(4, 255, 0);
+    margin-right: auto;
+    margin-left: auto;
+
+}
+
+#box2
+{
+    border:5px solid;
+    width:250px;
+    height:250px;
+    font-size:22px;
+    background:dodgerblue;
+
+
+}
+
+.b1
+{
+    width:100px;
+    height:100px;
+    border:1px solid;
+    font-size: 40px;
+    text-align: center;
+    background: tomato;
+    float:right;
+}

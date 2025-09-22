@@ -1,0 +1,57 @@
+#button
+{
+    background-color:green ;
+    color: aliceblue;
+    width: 100px;
+    padding: 10px;
+    border: 0cap;
+    border-radius: 10px;
+
+
+}
+
+#button:hover{
+    background-color: black;
+
+}
+
+#buy
+{
+    background-color:green ;
+    color: aliceblue;
+    width: 100px;
+    padding: 10px;
+    border: 0cap;
+    border-radius: 10px;
+
+
+}
+
+#buy:hover{
+    background-color: black;
+    cursor:pointer;
+
+}
+
+.container
+{
+    border-color:solid black;
+    border: 10px;
+    width: 25%;
+    margin:auto;
+    text-align: center;
+   
+}
+
+.heading
+{
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+.parentdiv
+{
+    display: flex;
+    justify-content: space-evenly;
+}
